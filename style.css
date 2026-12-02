@@ -21,21 +21,22 @@ header {
 }
 
 header .name {
-  width: 30%;
+  width: 22%;
   height: 200px;
 }
 
 header .name h1 {
   text-align: right;
-  padding-top: 10%;
+  padding-top: 0%;
 }
+
 .p1 {
   text-align: right;
 }
 
 header .profile-img {
-  width: 20%;
-  height: 250px;
+  width: 180px;
+  height: 230px;
 }
 
 header .profile-img img {
@@ -46,10 +47,9 @@ header .profile-img img {
 }
 
 header #about-me {
-  min-width: 50%;
+  min-width: 45%;
   min-height: 400px;
 }
-
 h2 {
   text-align: center;
 }
