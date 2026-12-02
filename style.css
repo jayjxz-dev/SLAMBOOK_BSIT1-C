@@ -21,11 +21,11 @@ header {
 }
 
 header .name {
-  width: 20%;
+  width: 30%;
   height: 200px;
 }
 
-header .name h1{
+header .name h1 {
   text-align: right;
   padding-top: 10%;
 }
@@ -46,7 +46,7 @@ header .profile-img img {
 }
 
 header #about-me {
-  min-width: 55%;
+  min-width: 50%;
   min-height: 400px;
 }
 
@@ -71,7 +71,6 @@ h4 {
 img:hover {
   transform: scale(1.2);
   transition: 1s;
-  
 }
 
 main {
@@ -93,7 +92,6 @@ main {
   flex-direction: row;
   justify-content: center;
   gap: 100px;
-  
 }
 
 .h2m {
@@ -144,7 +142,7 @@ main .description {
   border-radius: 8px;
   width: 100%;
   height: 100%;
-  object-fit: cover
+  object-fit: cover;
 }
 #thing {
   border: 1px solid white;
@@ -153,7 +151,7 @@ main .description {
   height: 200px;
   display: flex;
   justify-content: space-around;
- padding: 40px;
+  padding: 40px;
 }
 
 .pc {
