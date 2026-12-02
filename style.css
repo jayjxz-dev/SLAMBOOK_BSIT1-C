@@ -21,7 +21,7 @@ header {
 }
 
 header .name {
-  width: 22%;
+  width: 30%;
   height: 200px;
 }
 
@@ -35,7 +35,7 @@ header .name h1 {
 }
 
 header .profile-img {
-  width: 180px;
+  width: 20%;
   height: 230px;
 }
 
@@ -47,9 +47,10 @@ header .profile-img img {
 }
 
 header #about-me {
-  min-width: 45%;
+  min-width: 50%;
   min-height: 400px;
 }
+
 h2 {
   text-align: center;
 }
